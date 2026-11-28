@@ -9,4 +9,5 @@ I'm a maths student at the University of Warwick, interested in computer science
 - 📐 Offering GCSE and A-level maths and further maths tutoring
 
 ### Links
+- [Personal website](https://maxim-koz.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/maxim-kozlovskiy)
